@@ -147,6 +147,14 @@
 </div>
 
 <div class="pub-item">
+  <strong>COMPASS: Cross-OS Modeling of Plan-Aware State–Action Geometry for Computer-Use Agents</strong><br/>
+  <div class="authors">
+    Rongqian Chen, Qiufeng Li, <b>Yu Li</b>, Zeyu Fang, Sizhe Tang, Weidong Cao, Tian Lan
+  </div>
+  <span class="meta"><span class="text-blue"><i>AAAI 2027</i></span></span>
+</div>
+
+<div class="pub-item">
   <strong>Calibrating and Rotating: A Unified Framework for Weight Conditioning in PEFT</strong><br/>
   <div class="authors">
     Chang Da, Peng Xue, <b>Yu Li</b>, Yongxiang Liu, Pengxiang Xu, Shixun Zhang
