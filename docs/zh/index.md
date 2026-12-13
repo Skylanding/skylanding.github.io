@@ -131,6 +131,14 @@
 <div class="pub-list pub-plain">
 
 <div class="pub-item">
+  <strong>Reason in Chains, Learn in Trees: Self-Rectification and Grafting for Multi-turn Agent Policy Optimization</strong><br/>
+  <div class="authors">
+    <b>Yu Li</b>, Sizhe Tang, Tian Lan
+  </div>
+  <span class="meta"><span class="text-blue"><i>ACL Findings 2026</i></span></span>
+</div>
+
+<div class="pub-item">
   <strong>COMPASS: Cross-OS Modeling of Plan-Aware State–Action Geometry for Computer-Use Agents</strong><br/>
   <div class="authors">
     Rongqian Chen, Qiufeng Li, <b>Yu Li</b>, Zeyu Fang, Sizhe Tang, Weidong Cao, Tian Lan
@@ -140,9 +148,17 @@
 
 </div>
 
-### 视觉生成与高效微调 (Visual Generation and Efficient Fine-Tuning)
+### 高效推理与微调 (Efficient Inference and Fine-Tuning)
 
 <div class="pub-list pub-plain">
+
+<div class="pub-item">
+  <strong>MomentKV: Closing the Directional Gap in KV Cache Eviction for Long-Context Inference</strong><br/>
+  <div class="authors">
+    <b>Yu Li</b>, Binxu Li, Tian Lan
+  </div>
+  <span class="meta"><span class="text-blue"><i>COLM 2026</i></span></span> · <a href="https://arxiv.org/abs/2606.01563" target="_blank" rel="noopener">论文</a>
+</div>
 
 <div class="pub-item">
   <strong>CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion</strong><br/>
