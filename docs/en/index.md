@@ -54,48 +54,28 @@
 
 ---
 
-## Recent Research
+## Research Interests
 
-<div class="pub-list">
+Post-training is no longer only about policy learning; data and evaluation now matter more. My recent research centers on these three topics.
 
-<div class="pub-item">
-  <strong>On the Origin and Evolution of Training-Inference Mismatch in LLM Reinforcement Learning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Yufa Zhou, Tian Lan
-  </div>
-  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2610.40945" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/Skylanding/Training-Inference-Mismatch" target="_blank" rel="noopener">Code</a>
+<div class="focus-grid">
+
+<div class="focus-item">
+  <img src="../img/research/policy.svg" alt="Policy Learning">
+  <strong>Policy Learning</strong>
+  <p>How to assign a sparse outcome reward to each step of the reasoning process, and how a model learns from its own trajectories.</p>
 </div>
 
-<div class="pub-item">
-  <strong>ARISE: Agent Reasoning with Intrinsic Skill Evolution in Hierarchical Reinforcement Learning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Rui Miao, Zhengling Qi, Tian Lan
-  </div>
-  <span class="meta">Under review</span> · <a href="https://arxiv.org/abs/2603.16060" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/Skylanding/ARISE" target="_blank" rel="noopener">Code</a>
+<div class="focus-item">
+  <img src="../img/research/data.svg" alt="Data">
+  <strong>Data</strong>
+  <p>The tasks and environments a model trains on determine what it can learn. I work on building agentic tasks and environments.</p>
 </div>
 
-<div class="pub-item">
-  <strong>Right Meets Wrong: Bilateral Context Conditioning with Reward-Confidence Correction for GRPO</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Tian Lan, Zhengling Qi
-  </div>
-  <span class="meta">Under review</span> · <a href="https://arxiv.org/abs/2603.13134" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/Skylanding/BiCC" target="_blank" rel="noopener">Code</a>
-</div>
-
-<div class="pub-item">
-  <strong>Hindsight Self-Distillation: Demonstrating to the Teacher for On-Policy LLM Reasoning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Shu Hong, Tian Lan
-  </div>
-  <span class="meta">Under review</span> · <a href="https://arxiv.org/abs/2606.15576" target="_blank" rel="noopener">Paper</a>
-</div>
-
-<div class="pub-item">
-  <strong>VideoGen-Agent: Reinforcing Video Generation Agents</strong><br/>
-  <div class="authors">
-    Binxu Li, Haoyi Duan, Yuhui Zhang, ..., <b>Yu Li</b>, et al.
-  </div>
-  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2609.24997" target="_blank" rel="noopener">Paper</a>
+<div class="focus-item">
+  <img src="../img/research/eval.svg" alt="Evaluation">
+  <strong>Evaluation</strong>
+  <p>I focus on two questions: the mismatch between training and evaluation, namely reward hacking, and how to evaluate when the outcome is unverifiable.</p>
 </div>
 
 </div>

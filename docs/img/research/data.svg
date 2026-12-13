@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-label="Tasks and environments feeding an agent">
+  <rect width="240" height="140" rx="10" fill="#eef0fb"/>
+  <g stroke="#4051b5" stroke-width="2.5">
+    <rect x="24" y="26" width="26" height="26" rx="5" fill="#fff"/><rect x="56" y="26" width="26" height="26" rx="5" fill="#4051b5"/><rect x="88" y="26" width="26" height="26" rx="5" fill="#fff"/>
+    <rect x="24" y="58" width="26" height="26" rx="5" fill="#4051b5"/><rect x="56" y="58" width="26" height="26" rx="5" fill="#fff"/><rect x="88" y="58" width="26" height="26" rx="5" fill="#c9cef0"/>
+    <rect x="24" y="90" width="26" height="26" rx="5" fill="#fff"/><rect x="56" y="90" width="26" height="26" rx="5" fill="#c9cef0"/><rect x="88" y="90" width="26" height="26" rx="5" fill="#fff"/>
+  </g>
+  <path d="M124 60H160" stroke="#4051b5" stroke-width="2.5" stroke-linecap="round"/><path d="M166 60l-9-5v10z" fill="#4051b5"/>
+  <path d="M160 82H124" stroke="#e5533d" stroke-width="2.5" stroke-linecap="round"/><path d="M118 82l9-5v10z" fill="#e5533d"/>
+  <circle cx="194" cy="71" r="24" fill="#fff" stroke="#4051b5" stroke-width="2.5"/>
+  <circle cx="186" cy="66" r="3.5" fill="#4051b5"/><circle cx="202" cy="66" r="3.5" fill="#4051b5"/>
+  <path d="M185 78q9 7 18 0" fill="none" stroke="#4051b5" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

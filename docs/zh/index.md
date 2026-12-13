@@ -54,48 +54,28 @@
 
 ---
 
-## 近期研究 (Recent Research)
+## 研究兴趣 (Research Interests)
 
-<div class="pub-list">
+Post-training 关注的重点已经不仅仅是 policy learning，更重要的是 data 和 evaluation。我近期的研究围绕这三点展开。
 
-<div class="pub-item">
-  <strong>On the Origin and Evolution of Training-Inference Mismatch in LLM Reinforcement Learning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Yufa Zhou, Tian Lan
-  </div>
-  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2610.40945" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/Training-Inference-Mismatch" target="_blank" rel="noopener">代码</a>
+<div class="focus-grid">
+
+<div class="focus-item">
+  <img src="../img/research/policy.svg" alt="Policy Learning">
+  <strong>Policy Learning</strong>
+  <p>如何把稀疏的结果奖励分配到推理过程中的每一步，以及模型如何从自己的轨迹中学习。</p>
 </div>
 
-<div class="pub-item">
-  <strong>ARISE: Agent Reasoning with Intrinsic Skill Evolution in Hierarchical Reinforcement Learning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Rui Miao, Zhengling Qi, Tian Lan
-  </div>
-  <span class="meta">在投</span> · <a href="https://arxiv.org/abs/2603.16060" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/ARISE" target="_blank" rel="noopener">代码</a>
+<div class="focus-item">
+  <img src="../img/research/data.svg" alt="Data">
+  <strong>Data</strong>
+  <p>模型在什么样的任务和环境中训练，决定了它能学到什么。我关注 agentic 任务与环境的构建。</p>
 </div>
 
-<div class="pub-item">
-  <strong>Right Meets Wrong: Bilateral Context Conditioning with Reward-Confidence Correction for GRPO</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Tian Lan, Zhengling Qi
-  </div>
-  <span class="meta">在投</span> · <a href="https://arxiv.org/abs/2603.13134" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/BiCC" target="_blank" rel="noopener">代码</a>
-</div>
-
-<div class="pub-item">
-  <strong>Hindsight Self-Distillation: Demonstrating to the Teacher for On-Policy LLM Reasoning</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Shu Hong, Tian Lan
-  </div>
-  <span class="meta">在投</span> · <a href="https://arxiv.org/abs/2606.15576" target="_blank" rel="noopener">论文</a>
-</div>
-
-<div class="pub-item">
-  <strong>VideoGen-Agent: Reinforcing Video Generation Agents</strong><br/>
-  <div class="authors">
-    Binxu Li, Haoyi Duan, Yuhui Zhang, ..., <b>Yu Li</b>, et al.
-  </div>
-  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2609.24997" target="_blank" rel="noopener">论文</a>
+<div class="focus-item">
+  <img src="../img/research/eval.svg" alt="Evaluation">
+  <strong>Evaluation</strong>
+  <p>我主要关注两个问题：一是 training 与 eval 之间的 mismatch，也就是 reward hacking；二是当结果 unverifiable 时该如何评估。</p>
 </div>
 
 </div>
