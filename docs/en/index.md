@@ -142,46 +142,6 @@ Post-training is no longer only about policy learning. Data and evaluation now m
 
 ---
 
-## Experiences
-
-<div class="pub-list">
-
-<div class="pub-item">
-  <strong>Mobile Intelligence Lab, George Washington University</strong>
-  <div class="authors">
-    Research Topic: Post-training, RL, Reasoning
-  </div>
-  <span class="meta">Advisor: Prof. Tian Lan · Aug. 2025 – Present</span>
-</div>
-
-<div class="pub-item">
-  <strong>Artificial General Intelligence Lab, Westlake University</strong>
-  <div class="authors">
-    Research Topic: Generative AI
-  </div>
-  <span class="meta">Advisor: Prof. Chi Zhang · Mar. 2025 – Jul. 2025</span>
-</div>
-
-<div class="pub-item">
-  <strong>Cyber-Physical Systems Lab, UC Irvine</strong>
-  <div class="authors">
-    Research Topic: Multimodal Uncertainty Fusion
-  </div>
-  <span class="meta">Advisor: Prof. Mohammad Al Faruque · Jun. 2024 – Oct. 2024</span>
-</div>
-
-<div class="pub-item">
-  <strong>GREAT Summer Research Program, UC Davis</strong>
-  <div class="authors">
-    Research Topic: Deep Learning for Healthcare
-  </div>
-  <span class="meta">Advisor: Prof. Weijian Yang · Jul. 2023 – Oct. 2023</span>
-</div>
-
-</div>
-
----
-
 ## Honors and Awards
 
 - ICML 2026 Gold Reviewer (Top Reviewers Recognition), 2026

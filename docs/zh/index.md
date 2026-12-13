@@ -142,46 +142,6 @@ Post-training 关注的重点已经不仅仅是 policy learning，更重要的�
 
 ---
 
-## 科研经历 (Experiences)
-
-<div class="pub-list">
-
-<div class="pub-item">
-  <strong>乔治·华盛顿大学, 移动智能实验室</strong>
-  <div class="authors">
-    研究课题: 训练后优化, 强化学习, 推理
-  </div>
-  <span class="meta">导师: Prof. Tian Lan · 2025年8月 – 至今</span>
-</div>
-
-<div class="pub-item">
-  <strong>西湖大学, 人工通用智能实验室</strong>
-  <div class="authors">
-    研究课题: 生成式AI
-  </div>
-  <span class="meta">导师: Prof. Chi Zhang · 2025年3月 – 2025年7月</span>
-</div>
-
-<div class="pub-item">
-  <strong>加州大学尔湾分校, 信息物理系统实验室</strong>
-  <div class="authors">
-    研究课题: 多模态不确定性融合
-  </div>
-  <span class="meta">导师: Prof. Mohammad Al Faruque · 2024年6月 – 2024年10月</span>
-</div>
-
-<div class="pub-item">
-  <strong>加州大学戴维斯分校, GREAT 暑期科研项目</strong>
-  <div class="authors">
-    研究课题: 面向医疗健康的深度学习
-  </div>
-  <span class="meta">导师: Prof. Weijian Yang · 2023年7月 – 2023年10月</span>
-</div>
-
-</div>
-
----
-
 ## 荣誉奖项 (Honors and Awards)
 
 - ICML 2026 金牌审稿人 (Top Reviewers Recognition)，2026
