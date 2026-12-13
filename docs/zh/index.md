@@ -104,6 +104,8 @@
 
 ## 代表性论文 (Selected Publications)
 
+### LLM 推理与策略优化 (LLM Reasoning and Policy Optimization)
+
 <div class="pub-list pub-plain">
 
 <div class="pub-item">
@@ -122,29 +124,11 @@
   <span class="meta"><span class="text-blue"><i>NeurIPS 2026</i></span></span> · <a href="https://arxiv.org/abs/2512.23126" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/InsPO" target="_blank" rel="noopener">代码</a></span>
 </div>
 
-<div class="pub-item">
-  <strong>MomentKV: Closing the Directional Gap in KV Cache Eviction for Long-Context Inference</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Binxu Li, Tian Lan
-  </div>
-  <span class="meta"><span class="text-blue"><i>COLM 2026</i></span></span> · <a href="https://arxiv.org/abs/2606.01563" target="_blank" rel="noopener">论文</a>
 </div>
 
-<div class="pub-item">
-  <strong>Reason in Chains, Learn in Trees: Self-Rectification and Grafting for Multi-turn Agent Policy Optimization</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Sizhe Tang, Tian Lan
-  </div>
-  <span class="meta"><span class="text-blue"><i>ACL Findings 2026</i></span></span>
-</div>
+### 智能体系统 (Agentic Systems)
 
-<div class="pub-item">
-  <strong>CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion</strong><br/>
-  <div class="authors">
-    <b>Yu Li</b>, Yujun Cai, Chi Zhang
-  </div>
-  <span class="meta"><span class="text-blue"><i>CVPR 2026</i></span></span> · <a href="https://arxiv.org/abs/2602.18936" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/CraftLoRA" target="_blank" rel="noopener">代码</a> 
-</div>
+<div class="pub-list pub-plain">
 
 <div class="pub-item">
   <strong>COMPASS: Cross-OS Modeling of Plan-Aware State–Action Geometry for Computer-Use Agents</strong><br/>
@@ -152,6 +136,20 @@
     Rongqian Chen, Qiufeng Li, <b>Yu Li</b>, Zeyu Fang, Sizhe Tang, Weidong Cao, Tian Lan
   </div>
   <span class="meta"><span class="text-blue"><i>AAAI 2027</i></span></span>
+</div>
+
+</div>
+
+### 视觉生成与高效微调 (Visual Generation and Efficient Fine-Tuning)
+
+<div class="pub-list pub-plain">
+
+<div class="pub-item">
+  <strong>CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion</strong><br/>
+  <div class="authors">
+    <b>Yu Li</b>, Yujun Cai, Chi Zhang
+  </div>
+  <span class="meta"><span class="text-blue"><i>CVPR 2026</i></span></span> · <a href="https://arxiv.org/abs/2602.18936" target="_blank" rel="noopener">论文</a> · <a href="https://github.com/Skylanding/CraftLoRA" target="_blank" rel="noopener">代码</a> 
 </div>
 
 <div class="pub-item">
