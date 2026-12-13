@@ -58,7 +58,7 @@
 
 <img class="focus-pipeline" src="../img/research/pipeline.svg" alt="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation">
 
-Post-training is no longer only about policy learning; data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
+Post-training is no longer only about policy learning. Data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
 
 ---
 
