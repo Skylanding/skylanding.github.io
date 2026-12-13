@@ -104,9 +104,7 @@
 
 ## Selected Publications
 
-### Conferences
-
-<div class="pub-list">
+<div class="pub-list pub-plain">
 
 <div class="pub-item">
   <strong>OPPO: Bayesian Value Recursion for Token-Level Credit Assignment in LLM Reasoning</strong><br/>

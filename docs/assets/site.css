@@ -25,6 +25,9 @@
   border-radius: 8px;
   padding: 12px;
 }
+/* 无边框的紧凑列表：整栏连排，不再每篇单独成格 */
+.pub-list.pub-plain { gap: 14px; }
+.pub-plain .pub-item { border: 0; border-radius: 0; padding: 0; }
 .pub-item .meta { opacity: .75; font-size: .9em; margin-top: 2px; }
 .chips { margin-top: 6px; }
 .chip {
