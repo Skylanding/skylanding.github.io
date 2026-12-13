@@ -56,28 +56,9 @@
 
 ## Research Interests
 
-Post-training is no longer only about policy learning; data and evaluation now matter more. My recent research centers on these three topics.
+<img class="focus-pipeline" src="../img/research/pipeline.svg" alt="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation">
 
-<img class="focus-pipeline" src="../img/research/pipeline.svg" alt="The post-training pipeline: data, policy learning, evaluation">
-
-<div class="focus-grid">
-
-<div class="focus-item">
-  <strong>Data</strong>
-  <p>The tasks and environments a model trains on determine what it can learn. I work on building agentic tasks and environments.</p>
-</div>
-
-<div class="focus-item">
-  <strong>Policy Learning</strong>
-  <p>How to assign a sparse outcome reward to each step of the reasoning process, and how a model learns from its own trajectories.</p>
-</div>
-
-<div class="focus-item">
-  <strong>Evaluation</strong>
-  <p>I focus on two questions: the mismatch between training and evaluation, namely reward hacking, and how to evaluate when the outcome is unverifiable.</p>
-</div>
-
-</div>
+Post-training is no longer only about policy learning; data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
 
 ---
 

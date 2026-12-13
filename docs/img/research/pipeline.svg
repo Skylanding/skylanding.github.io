@@ -1,7 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" role="img" aria-label="Post-training pipeline: data, policy learning, evaluation, with reward fed back">
-<text x="120" y="22" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#2b3270">Data</text>
-<rect x="10" y="34" width="220" height="128" rx="10" fill="#eef0fb"/>
-<g transform="translate(10,34) scale(.9167)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-label="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation">
+<path d="M20 84L10 150H230L140 84Z" fill="#eef0fb" opacity=".7"/>
+<path d="M20 84L10 150M140 84L230 150" stroke="#4051b5" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<path d="M470 84L270 150H490L590 84Z" fill="#eef0fb" opacity=".7"/>
+<path d="M470 84L270 150M590 84L490 150" stroke="#4051b5" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<path d="M620 84L530 150H750L740 84Z" fill="#eef0fb" opacity=".7"/>
+<path d="M620 84L530 150M740 84L750 150" stroke="#4051b5" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<path d="M144 62.0H158" stroke="#7a80a0" stroke-width="2.2" stroke-linecap="round"/><path d="M167 62.0l-10-5.5v11z" fill="#7a80a0"/>
+<path d="M294 62.0H308" stroke="#7a80a0" stroke-width="2.2" stroke-linecap="round"/><path d="M317 62.0l-10-5.5v11z" fill="#7a80a0"/>
+<path d="M444 62.0H458" stroke="#7a80a0" stroke-width="2.2" stroke-linecap="round"/><path d="M467 62.0l-10-5.5v11z" fill="#7a80a0"/>
+<path d="M594 62.0H608" stroke="#7a80a0" stroke-width="2.2" stroke-linecap="round"/><path d="M617 62.0l-10-5.5v11z" fill="#7a80a0"/>
+<path d="M530 36V16H230V28" fill="none" stroke="#7a80a0" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/><path d="M230 37l-5.5-10h11z" fill="#7a80a0"/>
+<rect x="336" y="6" width="88" height="20" rx="10" fill="#fff"/><text x="380" y="21" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#7a80a0">training loop</text>
+<rect x="20" y="40" width="120" height="44" rx="9" fill="#eef0fb" stroke="#4051b5" stroke-width="2.5"/><text x="80.0" y="67" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2b3270">Tasks &amp; Envs</text>
+<rect x="170" y="40" width="120" height="44" rx="9" fill="#fff" stroke="#b5b9cc" stroke-width="1.8"/><text x="230.0" y="67" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#7a80a0">Rollout</text>
+<rect x="320" y="40" width="120" height="44" rx="9" fill="#fff" stroke="#b5b9cc" stroke-width="1.8"/><text x="380.0" y="67" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#7a80a0">Reward</text>
+<rect x="470" y="40" width="120" height="44" rx="9" fill="#eef0fb" stroke="#4051b5" stroke-width="2.5"/><text x="530.0" y="67" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2b3270">Policy Update</text>
+<rect x="620" y="40" width="120" height="44" rx="9" fill="#eef0fb" stroke="#4051b5" stroke-width="2.5"/><text x="680.0" y="67" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2b3270">Evaluation</text>
+<rect x="10" y="150" width="220" height="128" rx="10" fill="#eef0fb" stroke="#4051b5" stroke-width="1.5"/>
+<g transform="translate(10,150) scale(.9167)">
   <g stroke="#4051b5" stroke-width="2.5">
     <rect x="24" y="26" width="26" height="26" rx="5" fill="#fff"/><rect x="56" y="26" width="26" height="26" rx="5" fill="#4051b5"/><rect x="88" y="26" width="26" height="26" rx="5" fill="#fff"/>
     <rect x="24" y="58" width="26" height="26" rx="5" fill="#4051b5"/><rect x="56" y="58" width="26" height="26" rx="5" fill="#fff"/><rect x="88" y="58" width="26" height="26" rx="5" fill="#c9cef0"/>
@@ -13,9 +29,8 @@
   <circle cx="186" cy="66" r="3.5" fill="#4051b5"/><circle cx="202" cy="66" r="3.5" fill="#4051b5"/>
   <path d="M185 78q9 7 18 0" fill="none" stroke="#4051b5" stroke-width="2.5" stroke-linecap="round"/>
 </g>
-<text x="380" y="22" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#2b3270">Policy Learning</text>
-<rect x="270" y="34" width="220" height="128" rx="10" fill="#eef0fb"/>
-<g transform="translate(270,34) scale(.9167)">
+<rect x="270" y="150" width="220" height="128" rx="10" fill="#eef0fb" stroke="#4051b5" stroke-width="1.5"/>
+<g transform="translate(270,150) scale(.9167)">
   <g stroke="#4051b5" stroke-width="2.5" fill="none" stroke-linecap="round">
     <path d="M44 92H76M100 92H132M156 92H184"/>
   </g>
@@ -31,9 +46,8 @@
   </g>
   <g fill="#e5533d"><path d="M146 76l-5-9h10z"/><path d="M90 76l-5-9h10z" opacity=".7"/><path d="M34 76l-5-9h10z" opacity=".45"/></g>
 </g>
-<text x="640" y="22" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#2b3270">Evaluation</text>
-<rect x="530" y="34" width="220" height="128" rx="10" fill="#eef0fb"/>
-<g transform="translate(530,34) scale(.9167)">
+<rect x="530" y="150" width="220" height="128" rx="10" fill="#eef0fb" stroke="#4051b5" stroke-width="1.5"/>
+<g transform="translate(530,150) scale(.9167)">
   <path d="M24 22V114H140" fill="none" stroke="#9aa0b4" stroke-width="2" stroke-linecap="round"/>
   <path d="M28 104C60 96 76 76 96 56S124 30 136 26" fill="none" stroke="#e5533d" stroke-width="3" stroke-linecap="round"/>
   <path d="M28 104C60 96 76 80 96 76S124 82 136 88" fill="none" stroke="#4051b5" stroke-width="3" stroke-linecap="round"/>
@@ -42,12 +56,6 @@
   <path d="M179 44l8 8 14-17" fill="none" stroke="#4051b5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="162" y="76" width="56" height="40" rx="8" fill="#fff" stroke="#e5533d" stroke-width="2.5" stroke-dasharray="6 4"/>
   <path d="M183 90q0-6 7-6t7 6q0 4-7 7v3" fill="none" stroke="#e5533d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="107" r="2.2" fill="#e5533d"/>
+<text x="32" y="38" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#e5533d">train reward</text><text x="108" y="106" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#4051b5">eval</text>
 </g>
-<path d="M236 98H258" stroke="#4051b5" stroke-width="3" stroke-linecap="round"/><path d="M266 98l-11-6v12z" fill="#4051b5"/>
-<path d="M496 98H518" stroke="#4051b5" stroke-width="3" stroke-linecap="round"/><path d="M526 98l-11-6v12z" fill="#4051b5"/>
-<path d="M640 168V206H120V176" fill="none" stroke="#e5533d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-<path d="M380 206V176" stroke="#e5533d" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 5"/>
-<path d="M120 166l-6 11h12z" fill="#e5533d"/><path d="M380 166l-6 11h12z" fill="#e5533d"/>
-<rect x="476" y="195" width="68" height="22" rx="11" fill="#fff"/>
-<text x="510" y="211" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e5533d">reward</text>
 </svg>
