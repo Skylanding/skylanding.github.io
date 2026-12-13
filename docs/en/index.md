@@ -54,9 +54,7 @@
 
 ---
 
-## Selected Publications
-
-### Recent Research
+## Recent Research
 
 <div class="pub-list">
 
@@ -101,6 +99,10 @@
 </div>
 
 </div>
+
+---
+
+## Selected Publications
 
 ### Conferences
 

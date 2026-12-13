@@ -54,9 +54,7 @@
 
 ---
 
-## 代表性论文 (Selected Publications)
-
-### 近期研究 (Recent Research)
+## 近期研究 (Recent Research)
 
 <div class="pub-list">
 
@@ -89,7 +87,7 @@
   <div class="authors">
     <b>Yu Li</b>, Shu Hong, Tian Lan
   </div>
-  <span class="meta">Under review</span> · <a href="https://arxiv.org/abs/2606.15576" target="_blank" rel="noopener">Paper</a>
+  <span class="meta">在投</span> · <a href="https://arxiv.org/abs/2606.15576" target="_blank" rel="noopener">论文</a>
 </div>
 
 <div class="pub-item">
@@ -97,10 +95,14 @@
   <div class="authors">
     Binxu Li, Haoyi Duan, Yuhui Zhang, ..., <b>Yu Li</b>, et al.
   </div>
-  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2609.24997" target="_blank" rel="noopener">Paper</a>
+  <span class="meta">arXiv 2026</span> · <a href="https://arxiv.org/abs/2609.24997" target="_blank" rel="noopener">论文</a>
 </div>
 
 </div>
+
+---
+
+## 代表性论文 (Selected Publications)
 
 ### 会议论文 (Conferences)
 
