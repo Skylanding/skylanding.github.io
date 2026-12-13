@@ -58,22 +58,21 @@
 
 Post-training 关注的重点已经不仅仅是 policy learning，更重要的是 data 和 evaluation。我近期的研究围绕这三点展开。
 
+<img class="focus-pipeline" src="../img/research/pipeline.svg" alt="Post-training 流程：data、policy learning、evaluation">
+
 <div class="focus-grid">
 
 <div class="focus-item">
-  <img src="../img/research/policy.svg" alt="Policy Learning">
-  <strong>Policy Learning</strong>
-  <p>如何把稀疏的结果奖励分配到推理过程中的每一步，以及模型如何从自己的轨迹中学习。</p>
-</div>
-
-<div class="focus-item">
-  <img src="../img/research/data.svg" alt="Data">
   <strong>Data</strong>
   <p>模型在什么样的任务和环境中训练，决定了它能学到什么。我关注 agentic 任务与环境的构建。</p>
 </div>
 
 <div class="focus-item">
-  <img src="../img/research/eval.svg" alt="Evaluation">
+  <strong>Policy Learning</strong>
+  <p>如何把稀疏的结果奖励分配到推理过程中的每一步，以及模型如何从自己的轨迹中学习。</p>
+</div>
+
+<div class="focus-item">
   <strong>Evaluation</strong>
   <p>我主要关注两个问题：一是 training 与 eval 之间的 mismatch，也就是 reward hacking；二是当结果 unverifiable 时该如何评估。</p>
 </div>
