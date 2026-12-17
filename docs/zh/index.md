@@ -43,6 +43,7 @@
 
 <div class="news-scroll" markdown>
 
+- **[12/2026]** 四篇论文被 ICLR 2027 接收 🎉，其中包括 BiCC 和 The Arithmetic of LLM Post-Training。
 - **[09/2026]** OPPO 和 InsPO 被 NeurIPS 2026 接收 🎉. 悉尼见！
 - **[07/2026]** MomentKV 被 COLM 2026 接收 🎉.
 - **[06/2026]** 开始担任 TMLR 审稿人。
@@ -67,6 +68,30 @@ Post-training 关注的重点已经不仅仅是 policy learning，更重要的�
 ### LLM 推理与策略优化 (LLM Reasoning and Policy Optimization)
 
 <div class="pub-list pub-plain">
+
+<div class="pub-item">
+  <strong>When Right Meets Wrong: Bilateral Context Conditioning with Reward-Confidence Correction for GRPO</strong><br/>
+  <div class="authors">
+    <b>Yu Li</b>, Tian Lan, Zhengling Qi
+  </div>
+  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span> · <a href="https://arxiv.org/abs/2603.13134" target="_blank" rel="noopener">Paper</a>
+</div>
+
+<div class="pub-item">
+  <strong>The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient</strong><br/>
+  <div class="authors">
+    Yufa Zhou*, <b>Yu Li</b>* (* equal contribution)
+  </div>
+  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span> · <a href="https://arxiv.org/abs/2612.17722" target="_blank" rel="noopener">Paper</a>
+</div>
+
+<div class="pub-item">
+  <strong>What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking</strong><br/>
+  <div class="authors">
+    Yufa Zhou, Xunjian Yin, Yichen Wang, <b>Yu Li</b>, Anru Zhang
+  </div>
+  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span>
+</div>
 
 <div class="pub-item">
   <strong>OPPO: Bayesian Value Recursion for Token-Level Credit Assignment in LLM Reasoning</strong><br/>
@@ -95,7 +120,7 @@ Post-training 关注的重点已经不仅仅是 policy learning，更重要的�
   <div class="authors">
     <b>Yu Li</b>, Sizhe Tang, Tian Lan
   </div>
-  <span class="meta"><span class="text-blue"><i>ACL Findings 2026</i></span></span>
+  <span class="meta"><span class="text-blue"><i>ACL Findings 2026</i></span></span> · <a href="https://aclanthology.org/2026.findings-acl.229/" target="_blank" rel="noopener">Paper</a>
 </div>
 
 <div class="pub-item">
@@ -104,6 +129,14 @@ Post-training 关注的重点已经不仅仅是 policy learning，更重要的�
     Rongqian Chen, Qiufeng Li, <b>Yu Li</b>, Zeyu Fang, Sizhe Tang, Weidong Cao, Tian Lan
   </div>
   <span class="meta"><span class="text-blue"><i>AAAI 2027</i></span></span>
+</div>
+
+<div class="pub-item">
+  <strong>VideoGen-Agent: Reinforcing Video Generation Agents</strong><br/>
+  <div class="authors">
+    Binxu Li, Haoyi Duan, Yuhui Zhang, Yaohui Zhang, Zihao Lin, Kaituo Feng, Suozhi Huang, Xiangyi Li, <b>Yu Li</b>, Chunyuan Li, Shilong Liu, Mengdi Wang
+  </div>
+  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span> · <a href="https://arxiv.org/abs/2609.24997" target="_blank" rel="noopener">Paper</a>
 </div>
 
 </div>
