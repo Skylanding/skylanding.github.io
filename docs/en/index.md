@@ -88,7 +88,7 @@ Post-training is no longer only about policy learning. Data and evaluation now m
 <div class="pub-item">
   <strong>What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking</strong><br/>
   <div class="authors">
-    Yufa Zhou, Xunjian Yin, Yichen Wang, <b>Yu Li</b>, Anru Zhang
+    Yufa Zhou, Xunjian Yin, Yichen Wang, <b>Yu Li</b>, Anru R. Zhang
   </div>
   <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span> · <a href="https://arxiv.org/abs/2612.10167" target="_blank" rel="noopener">Paper</a>
 </div>
