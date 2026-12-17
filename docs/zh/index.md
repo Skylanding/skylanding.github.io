@@ -90,7 +90,7 @@ Post-training 关注的重点已经不仅仅是 policy learning，更重要的�
   <div class="authors">
     Yufa Zhou, Xunjian Yin, Yichen Wang, <b>Yu Li</b>, Anru Zhang
   </div>
-  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span>
+  <span class="meta"><span class="text-blue"><i>ICLR 2027</i></span></span> · <a href="https://arxiv.org/abs/2612.10167" target="_blank" rel="noopener">Paper</a>
 </div>
 
 <div class="pub-item">
