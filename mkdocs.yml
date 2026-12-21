@@ -1,6 +1,7 @@
 site_name: Yuu's Website
 # site_url: https://<your-username>.github.io/<your-repo>/
 theme:
+  custom_dir: overrides
   name: material
   language: en
   logo: img/logo/metagross.gif
