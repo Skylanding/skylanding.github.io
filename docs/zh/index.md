@@ -97,9 +97,13 @@ locale: zh
 
 ## 研究兴趣 {#research-interests}
 
+<div class="research-overview" markdown>
+
 <a href="../img/research/pipeline.svg" target="_blank" rel="noopener"><img class="focus-pipeline" src="../img/research/pipeline.svg" alt="Post-training 流程，放大展示 data、policy learning 与 evaluation"></a>
 
 Post-training 关注的重点已经不仅仅是 policy learning，更重要的是 data 和 evaluation。在 **policy learning** 上，我关注如何把稀疏的结果奖励分配到推理过程中的每一步。在 **data** 上，我关注 agentic 任务与环境的构建。在 **evaluation** 上，我主要关注两个问题，一个是 **training 与 eval 之间的 mismatch**，也就是 reward hacking，另一个是如何处理 **unverifiable** 的问题。
+
+</div>
 
 ## 代表性论文 {#selected-publications}
 

@@ -71,7 +71,18 @@ summary { font-size: 14px; margin-top: 6px; }
 .authors { font-size: 14px; color: var(--muted); margin-top: 4px; }
 .authors b { color: var(--ink); }
 .authors a { display: inline-block; margin-left: 5px; font-weight: 500; }
-.focus-pipeline { display: block; width: min(100%, 640px); margin: auto; cursor: zoom-in; }
+main:has(.research-overview) { container-type: inline-size; }
+.research-overview { display: grid; align-items: center; gap: 16px; }
+.research-overview p { margin: 0; }
+.focus-pipeline { display: block; width: min(100%, 520px); margin: auto; cursor: zoom-in; }
+@container (min-width: 760px) {
+  .research-overview {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
 @media (min-width: 941px) {
   aside { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; scrollbar-width: thin; }
 }

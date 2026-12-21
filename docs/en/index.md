@@ -97,9 +97,13 @@ This website was stolen from my <a href="https://maechd.github.io/">best friend 
 
 ## Research Interests {#research-interests}
 
+<div class="research-overview" markdown>
+
 <a href="img/research/pipeline.svg" target="_blank" rel="noopener"><img class="focus-pipeline" src="img/research/pipeline.svg" alt="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation"></a>
 
 Post-training is no longer only about policy learning. Data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
+
+</div>
 
 ## Selected Publications {#selected-publications}
 
