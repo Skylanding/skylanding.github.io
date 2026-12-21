@@ -11,7 +11,7 @@ window.MathJax = {
   }
 };
 
-document$.subscribe(() => {
+if (window.document$) document$.subscribe(() => {
   MathJax.startup.output.clearCache();
   MathJax.typesetClear();
   MathJax.texReset();

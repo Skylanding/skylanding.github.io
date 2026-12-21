@@ -1,0 +1,80 @@
+{% set zh = page.meta.locale == 'zh' %}
+{% set archive = page.meta.archive %}
+{% set home = '../' if archive else '../../' %}
+{% set blog = './' if archive else '../' %}
+{% set root = home ~ ('../' if zh else '') %}
+{% set slug = '' if archive else page.file.name ~ '/' %}
+{% set blog_name = '博客' if zh else 'Blog' %}
+{% set chapters = (page.toc | first).children if page.toc | length else [] %}
+{% macro chapter_links() %}
+      {% for chapter in chapters %}
+        {% for item in (chapter.children if archive else [chapter]) %}
+        <a href="{{ item.url }}">{{ item.title }}</a>
+        {% endfor %}
+      {% endfor %}
+{% endmacro %}
+<!doctype html>
+<html lang="{{ page.meta.locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | e }} | {{ config.site_name }}</title>
+  <link rel="icon" href="{{ config.theme.favicon | url }}">
+  <link rel="stylesheet" href="{{ 'assets/home.css' | url }}">
+  <link rel="stylesheet" href="{{ 'assets/blog.css' | url }}">
+  <script defer src="{{ 'assets/blog.js' | url }}"></script>
+  {% if not archive %}<script defer src="{{ "assets/reading-time.js" | url }}"></script>{% endif %}
+  {% if 'arithmatex' in page.content %}
+  <script defer src="{{ 'assets/mathjax.js' | url }}"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  {% endif %}
+</head>
+<body class="blog">
+  <aside>
+    <header>
+      <a href="{{ home }}"><img class="hero-avatar" src="{{ 'img/YuLi_asmundson2023.jpg' | url }}" alt="{{ '主页' if zh else 'Home' }}"></a>
+      <div class="name">{{ '李煜' if zh else 'Yuu Li' }}<small>{{ 'Yuu Li' if zh else '李煜' }} · ユウ・リー · 유 이</small></div>
+    </header>
+    <div class="sidebar">
+
+      {% if chapters %}
+      <div class="desktop-toc">
+      <h2>{{ ('分类' if zh else 'Categories') if archive else ('本文目录' if zh else 'On this page') }}</h2>
+      {{ chapter_links() }}
+      </div>
+      {% endif %}
+      {% if not archive and page.meta.related %}
+      <h2>{{ page.meta.section }}</h2>
+      {% for path, title in page.meta.related %}
+      <a href="../{{ path }}/">{{ title | e }}</a>
+      {% endfor %}
+      {% endif %}
+    </div>
+  </aside>
+  <main>
+    <nav>
+      <a href="{{ home }}">{{ '主页' if zh else 'Home' }}</a>
+      <a href="{{ blog }}">{{ blog_name }}</a>
+      <button type="button" aria-expanded="false" aria-controls="search">{{ '搜索' if zh else 'Search' }}</button>
+      <a href="{{ root }}{{ '' if zh else 'zh/' }}blog/{{ slug }}">{{ 'English' if zh else '简体中文' }}</a>
+    </nav>
+    <div id="search" hidden data-root="{{ root }}">
+      <input type="search" aria-label="{{ '搜索文章' if zh else 'Search posts' }}" placeholder="{{ '搜索标题或正文' if zh else 'Search titles and articles' }}">
+      <div aria-live="polite"></div>
+    </div>
+    {% if chapters %}
+    <details class="mobile-toc">
+      <summary>{{ ('分类' if zh else 'Categories') if archive else ('本文目录' if zh else 'On this page') }}</summary>
+      {{ chapter_links() }}
+    </details>
+    {% endif %}
+    <article class="{{ 'archive' if archive else 'post' }}">
+      {% if not archive %}
+      <div class="byline"><a href="{{ blog }}">{{ page.meta.section }}</a> · <time>{{ page.meta.post_date }}</time></div>
+      {% endif %}
+      {{ page.content }}
+    </article>
+    {% if not archive %}<footer><a href="{{ blog }}">← {{ '全部文章' if zh else 'All posts' }}</a></footer>{% endif %}
+  </main>
+</body>
+</html>

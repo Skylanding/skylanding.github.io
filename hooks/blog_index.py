@@ -51,55 +51,50 @@ def _parse_post(filepath):
     return title, category
 
 
-def on_page_markdown(markdown, page, config, files, **kwargs):
-    if not page.file.src_path.endswith("blog/index.md"):
+def _date(filename):
+    match = re.match(r"(\d{2})(\d{2})_(\d{2})", filename)
+    if not match:
+        return ""
+    month, day, year = match.groups()
+    return f"20{year}-{month}-{day}"
+
+
+def on_page_markdown(markdown, page, **kwargs):
+    directory, filename = os.path.split(page.file.abs_src_path)
+    if os.path.basename(directory) != "blog":
         return markdown
 
-    if "<!-- blog-posts -->" not in markdown:
+    zh = os.path.basename(os.path.dirname(directory)) == "zh"
+    labels = CATEGORIES_ZH if zh else CATEGORIES_EN
+    category = page.meta.get("category", "essay")
+    archive = filename == "index.md"
+    page.meta.update(template="blog.html", locale="zh" if zh else "en",
+                     archive=archive, post_date=_date(filename),
+                     section=labels.get(category, category))
+
+    groups = {}
+    for name in os.listdir(directory):
+        if name.endswith(".md") and name != "index.md" and not name.startswith("_"):
+            title, cat = _parse_post(os.path.join(directory, name))
+            groups.setdefault(cat, []).append((_date(name), name, title))
+
+    for posts in groups.values():
+        posts.sort(reverse=True)
+    if not archive:
+        page.meta["related"] = [
+            (name[:-3], title) for _, name, title in groups.get(category, [])
+            if name != filename
+        ][:4]
         return markdown
-
-    blog_dir = os.path.dirname(page.file.abs_src_path)
-    loc = getattr(page.file, "locale", None)
-    theme_lang = None
-    if config is not None:
-        theme = config.get("theme") if hasattr(config, "get") else getattr(config, "theme", None)
-        theme_lang = getattr(theme, "language", None) if theme is not None else None
-    path = (page.file.abs_src_path or page.file.src_path or "").replace("\\", "/")
-    is_zh = (
-        loc == "zh"
-        or (isinstance(theme_lang, str) and theme_lang.startswith("zh"))
-        or os.path.basename(os.path.dirname(blog_dir)) == "zh"
-        or "/docs/zh/" in path
-        or "/zh/" in path
-        or (page.file.src_path or "").startswith("zh/")
-    )
-    cat_labels = CATEGORIES_ZH if is_zh else CATEGORIES_EN
-
-    categorized = {}
-    for f in sorted(os.listdir(blog_dir), reverse=True):
-        if f.endswith(".md") and f != "index.md" and not f.startswith("_"):
-            title, cat = _parse_post(os.path.join(blog_dir, f))
-            categorized.setdefault(cat, []).append(f"- [{title}]({f})")
-
-    placeholder = "- 敬请期待。" if is_zh else "- Coming soon."
-    if not categorized:
-        return markdown.replace("<!-- blog-posts -->", placeholder)
 
     sections = []
-    seen = set()
-    for cat in CATEGORY_ORDER:
-        if cat in categorized or cat in ALWAYS_SHOW:
-            label = cat_labels.get(cat, cat)
-            sections.append(f"### {label}\n")
-            sections.append("\n".join(categorized.get(cat, [placeholder])))
-            sections.append("")
-            seen.add(cat)
-
-    for cat in sorted(categorized.keys()):
-        if cat not in seen:
-            label = cat_labels.get(cat, cat)
-            sections.append(f"### {label}\n")
-            sections.append("\n".join(categorized[cat]))
-            sections.append("")
-
+    for cat in CATEGORY_ORDER + sorted(groups.keys() - set(CATEGORY_ORDER)):
+        if cat not in groups and cat not in ALWAYS_SHOW:
+            continue
+        sections.append(f"### {labels.get(cat, cat)}\n")
+        for date, name, title in groups.get(cat, []):
+            sections.append(f'- <time datetime="{date}">{date}</time> [{title}]({name})')
+        if not groups.get(cat):
+            sections.append("- 敬请期待。" if zh else "- Coming soon.")
+        sections.append("")
     return markdown.replace("<!-- blog-posts -->", "\n".join(sections))

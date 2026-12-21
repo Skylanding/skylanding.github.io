@@ -10,8 +10,8 @@ locale: zh
   <img class="hero-avatar" src="../img/YuLi_asmundson2023.jpg" alt="Yuu Li">
   <h1>李煜<small>Yuu Li · ユウ・リー · 유 이</small></h1>
 </header>
-<p class="caption">2023年 UC Davis Asmundson Hall 的快乐时光</p>
-<p class="hero-role">乔治·华盛顿大学 ECE 博士候选人</p>
+<p class="caption">2023 年夏天，在 UC Davis 的快乐时光。</p>
+<p class="hero-role">乔治·华盛顿大学<br>电子与计算机工程博士候选人</p>
 <div class="hero-links">
   <a href="../file/CV_Yu_Li.pdf">简历</a>
   <a href="https://github.com/skylanding" target="_blank" rel="noopener">GitHub</a>
@@ -26,20 +26,22 @@ locale: zh
 
 <div class="edu-list">
 <div class="edu-row">
-  <div><strong>乔治·华盛顿大学 (George Washington University)</strong>，华盛顿特区<div class="edu-detail">电子与计算机工程系 (ECE) 博士 · GPA 4.0/4.0</div></div>
-  <span class="edu-date">2025.8 – 2028.12（预计）</span>
+  <strong>乔治·华盛顿大学</strong>
+  <div class="edu-detail">电子与计算机工程博士在读</div>
+  <span class="edu-date">GPA 4.0/4.0 · 2025 – 2028（预计）</span>
 </div>
 <div class="edu-row">
-  <div><strong>武汉大学 (Wuhan University)</strong>，弘毅学堂，中国武汉<div class="edu-detail">微电子科学与技术 工学学士 · GPA 3.87/4.0</div></div>
-  <span class="edu-date">2021.9 – 2025.5</span>
+  <strong>武汉大学 · 弘毅学堂</strong>
+  <div class="edu-detail">微电子科学与技术学士</div>
+  <span class="edu-date">GPA 3.87/4.0 · 2021 – 2025</span>
 </div>
 </div>
 
 ## 学术服务 {#academic-services}
 
-审稿机制正在崩坏，但认真的审稿仍在继续：
+同行评审系统的压力越来越大，我依然会认真读完每一篇稿件。
 
-- **会议审稿人:** NeurIPS’26, COLM’26, ACM MM’26, ICML’26, ICLR’26, AAAI’26, ICASSP’26
+- **会议审稿人:**<br>{NeurIPS/ICML/ICLR/AAAI/ARR/COLM}<br>{’26/’27（进行中）}
 - **期刊审稿人:** TMLR, TPAMI, ToN, Neurocomputing
 
 ## 荣誉奖项 {#honors-and-awards}
@@ -66,18 +68,15 @@ locale: zh
 <main markdown>
 
 <nav>
-  <a href="#news">动态</a>
-  <a href="#research-interests">研究</a>
   <a href="#selected-publications">论文</a>
-  <a href="#academic-services">服务</a>
-  <a href="#honors-and-awards">荣誉</a>
+  <a href="#research-interests">研究</a>
   <a href="blog/">博客</a>
   <a href="../">English</a>
 </nav>
 
-<p>我目前是二年级博士候选人，导师是 <a href="https://www2.seas.gwu.edu/~tlan/">Tian Lan</a> 教授，并与 <a href="https://sites.google.com/view/statsqizl/">Zhengling Qi</a> 教授合作。我在做一些关于 LLM 的 tiny research，主要关注 LLM 训练与推理内部机理的归因与优化。</p>
+<p>我目前是二年级博士候选人，导师是 <a href="https://www2.seas.gwu.edu/~tlan/">Tian Lan</a> 教授，并与 <a href="https://sites.google.com/view/statsqizl/">Zhengling Qi</a> 教授合作。我主要研究大语言模型后训练中的信用分配和策略优化。</p>
 
-<p class="hero-topics"><span class="hero-label">研究方向</span>LLM 推理 · 智能体系统 · 视觉与控制</p>
+<p class="hero-topics"><span class="hero-label">其他研究方向</span>自动科研 · 长程智能体 · 模型推理 · 生成模型</p>
 
 ## 近期动态 {#news}
 

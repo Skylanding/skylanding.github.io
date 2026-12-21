@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (path.indexOf("/blog/") === -1) return;
   if (path.match(/\/blog\/?$/) || path.match(/\/blog\/index/)) return;
 
-  var article = document.querySelector(".md-content__inner");
+  var article = document.querySelector(".post, .md-content__inner");
   if (!article) return;
 
   var text = article.innerText || "";
@@ -18,15 +18,8 @@ document.addEventListener("DOMContentLoaded", function () {
   var isZh = document.documentElement.lang === "zh" ||
     location.pathname.indexOf("/zh/") !== -1;
 
-  var label = isZh
-    ? "⏱️ 阅读时间: ~" + minutes + " 分钟"
-    : "⏱️ Reading time: ~" + minutes + " min";
-
-  var h1 = article.querySelector("h1");
-  if (!h1) return;
-
-  var el = document.createElement("div");
-  el.className = "reading-time";
-  el.textContent = label;
-  h1.parentNode.insertBefore(el, h1.nextSibling);
+  var byline = article.querySelector(".byline");
+  if (byline) {
+    byline.append(" · " + minutes + (isZh ? " 分钟阅读" : " min read"));
+  }
 });

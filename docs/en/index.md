@@ -10,8 +10,8 @@ locale: en
   <img class="hero-avatar" src="img/YuLi_asmundson2023.jpg" alt="Yuu Li">
   <h1>Yuu Li<small>李煜 · ユウ・リー · 유 이</small></h1>
 </header>
-<p class="caption">Happy times at Asmundson Hall, UC Davis, 2023</p>
-<p class="hero-role">Ph.D. Candidate in ECE at GW</p>
+<p class="caption">Happy time at UC Davis, Summer 2023.</p>
+<p class="hero-role">Ph.D. Candidate in Electrical and Computer Engineering at GW</p>
 <div class="hero-links">
   <a href="file/CV_Yu_Li.pdf">CV</a>
   <a href="https://github.com/skylanding" target="_blank" rel="noopener">GitHub</a>
@@ -26,20 +26,22 @@ locale: en
 
 <div class="edu-list">
 <div class="edu-row">
-  <div><strong>George Washington University</strong>, Washington, D.C.<div class="edu-detail">Ph.D. in Electrical and Computer Engineering · GPA 4.0/4.0</div></div>
-  <span class="edu-date">2025.8 – 2028.12 (expected)</span>
+  <strong>George Washington University</strong>
+  <div class="edu-detail">Ph.D. in Electrical and Computer Engineering</div>
+  <span class="edu-date">GPA 4.0/4.0 · 2025 – 2028 (expected)</span>
 </div>
 <div class="edu-row">
-  <div><strong>Wuhan University</strong>, Hongyi Honor College, China<div class="edu-detail">B.Eng. in Microelectronics Science and Technology · GPA 3.87/4.0</div></div>
-  <span class="edu-date">2021.9 – 2025.5</span>
+  <strong>Wuhan University · Hongyi Honor College</strong>
+  <div class="edu-detail">B.Eng. in Microelectronics</div>
+  <span class="edu-date">GPA 3.87/4.0 · 2021 – 2025</span>
 </div>
 </div>
 
 ## Academic Services {#academic-services}
 
-The peer review mechanism is breaking down, but conscientious peer review endures:
+The peer review system is under growing pressure. I still take the time to read each paper carefully.
 
-- **Conference Reviewer:** NeurIPS’26, COLM’26, ACM MM’26, ICML’26, ICLR’26, AAAI’26, ICASSP’26
+- **Conference Reviewer:**<br>{NeurIPS/ICML/ICLR/AAAI/ARR/COLM}<br>{’26/’27 (ongoing)}
 - **Journal Reviewer:** TMLR, TPAMI, ToN, Neurocomputing
 
 ## Honors and Awards {#honors-and-awards}
@@ -66,18 +68,15 @@ This website was stolen from my <a href="https://maechd.github.io/">best friend 
 <main markdown>
 
 <nav>
-  <a href="#news">News</a>
-  <a href="#research-interests">Research</a>
   <a href="#selected-publications">Publications</a>
-  <a href="#academic-services">Service</a>
-  <a href="#honors-and-awards">Honors</a>
+  <a href="#research-interests">Research</a>
   <a href="blog/">Blog</a>
   <a href="zh/">简体中文</a>
 </nav>
 
-<p>I am a second-year Ph.D. candidate supervised by <a href="https://www2.seas.gwu.edu/~tlan/">Prof. Tian Lan</a> and work with <a href="https://sites.google.com/view/statsqizl/">Prof. Zhengling Qi</a>. I do tiny research on LLMs, mainly exploring the internal mechanisms of LLM training and inference and performing attribution-based optimization.</p>
+<p>I am a second-year Ph.D. candidate supervised by <a href="https://www2.seas.gwu.edu/~tlan/">Prof. Tian Lan</a> and work with <a href="https://sites.google.com/view/statsqizl/">Prof. Zhengling Qi</a>. I study credit assignment and policy optimization in LLM post-training.</p>
 
-<p class="hero-topics"><span class="hero-label">Research</span>LLM Reasoning · Agentic Systems · Vision and Control</p>
+<p class="hero-topics"><span class="hero-label">Other interests</span>Autoresearch · Long-horizon agents · Inference · Generative models</p>
 
 ## News {#news}
 
