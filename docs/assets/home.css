@@ -71,7 +71,7 @@ summary { font-size: 14px; margin-top: 6px; }
 .authors { font-size: 14px; color: var(--muted); margin-top: 4px; }
 .authors b { color: var(--ink); }
 .authors a { display: inline-block; margin-left: 5px; font-weight: 500; }
-.focus-pipeline { display: block; margin: auto; }
+.focus-pipeline { display: block; width: min(100%, 640px); margin: auto; cursor: zoom-in; }
 @media (min-width: 941px) {
   aside { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; scrollbar-width: thin; }
 }

@@ -39,7 +39,7 @@ locale: zh
 
 ## 学术服务 {#academic-services}
 
-同行评审系统的压力越来越大，我依然会认真读完每一篇稿件。
+同行评审系统正承受着巨大的压力，我感到有些不安……
 
 - **会议审稿人:**<br>{NeurIPS/ICML/ICLR/AAAI/ARR/COLM}<br>{’26/’27（进行中）}
 - **期刊审稿人:** TMLR, TPAMI, ToN, Neurocomputing
@@ -68,8 +68,8 @@ locale: zh
 <main markdown>
 
 <nav>
-  <a href="#selected-publications">论文</a>
   <a href="#research-interests">研究</a>
+  <a href="#selected-publications">论文</a>
   <a href="blog/">博客</a>
   <a href="../">English</a>
 </nav>
@@ -94,6 +94,12 @@ locale: zh
 <li><time>2026-02</time><span>CRAFT-LoRA 被 CVPR 2026 接收 🎉.</span></li>
 </ul>
 </details>
+
+## 研究兴趣 {#research-interests}
+
+<a href="../img/research/pipeline.svg" target="_blank" rel="noopener"><img class="focus-pipeline" src="../img/research/pipeline.svg" alt="Post-training 流程，放大展示 data、policy learning 与 evaluation"></a>
+
+Post-training 关注的重点已经不仅仅是 policy learning，更重要的是 data 和 evaluation。在 **policy learning** 上，我关注如何把稀疏的结果奖励分配到推理过程中的每一步。在 **data** 上，我关注 agentic 任务与环境的构建。在 **evaluation** 上，我主要关注两个问题，一个是 **training 与 eval 之间的 mismatch**，也就是 reward hacking，另一个是如何处理 **unverifiable** 的问题。
 
 ## 代表性论文 {#selected-publications}
 
@@ -204,11 +210,5 @@ locale: zh
 </div>
 
 <p>完整论文列表请见我的<a href="https://scholar.google.com/citations?user=EjGk0dwAAAAJ&hl=en" target="_blank" rel="noopener">谷歌学术</a>主页。</p>
-
-## 研究兴趣 {#research-interests}
-
-<img class="focus-pipeline" src="../img/research/pipeline.svg" alt="Post-training 流程，放大展示 data、policy learning 与 evaluation">
-
-Post-training 关注的重点已经不仅仅是 policy learning，更重要的是 data 和 evaluation。在 **policy learning** 上，我关注如何把稀疏的结果奖励分配到推理过程中的每一步。在 **data** 上，我关注 agentic 任务与环境的构建。在 **evaluation** 上，我主要关注两个问题，一个是 **training 与 eval 之间的 mismatch**，也就是 reward hacking，另一个是如何处理 **unverifiable** 的问题。
 
 </main>

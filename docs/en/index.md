@@ -39,7 +39,7 @@ locale: en
 
 ## Academic Services {#academic-services}
 
-The peer review system is under growing pressure. I still take the time to read each paper carefully.
+The peer review system is under immense pressure, and I feel a little uneasy about it.
 
 - **Conference Reviewer:**<br>{NeurIPS/ICML/ICLR/AAAI/ARR/COLM}<br>{’26/’27 (ongoing)}
 - **Journal Reviewer:** TMLR, TPAMI, ToN, Neurocomputing
@@ -68,8 +68,8 @@ This website was stolen from my <a href="https://maechd.github.io/">best friend 
 <main markdown>
 
 <nav>
-  <a href="#selected-publications">Publications</a>
   <a href="#research-interests">Research</a>
+  <a href="#selected-publications">Publications</a>
   <a href="blog/">Blog</a>
   <a href="zh/">简体中文</a>
 </nav>
@@ -94,6 +94,12 @@ This website was stolen from my <a href="https://maechd.github.io/">best friend 
 <li><time>2026-02</time><span>CRAFT-LoRA is accepted to CVPR 2026 🎉.</span></li>
 </ul>
 </details>
+
+## Research Interests {#research-interests}
+
+<a href="img/research/pipeline.svg" target="_blank" rel="noopener"><img class="focus-pipeline" src="img/research/pipeline.svg" alt="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation"></a>
+
+Post-training is no longer only about policy learning. Data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
 
 ## Selected Publications {#selected-publications}
 
@@ -204,11 +210,5 @@ This website was stolen from my <a href="https://maechd.github.io/">best friend 
 </div>
 
 <p>For the full list of publications, please see my <a href="https://scholar.google.com/citations?user=EjGk0dwAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
-
-## Research Interests {#research-interests}
-
-<img class="focus-pipeline" src="img/research/pipeline.svg" alt="A post-training pipeline with zoomed-in views of data, policy learning, and evaluation">
-
-Post-training is no longer only about policy learning. Data and evaluation now matter more. On **policy learning**, I study how to assign a sparse outcome reward to each step of the reasoning process. On **data**, I work on building agentic tasks and environments. On **evaluation**, I focus on two questions: the **mismatch between training and evaluation**, namely reward hacking, and how to handle **unverifiable** problems.
 
 </main>
