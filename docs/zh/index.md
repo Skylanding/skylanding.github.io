@@ -46,6 +46,7 @@ locale: zh
 
 ## 荣誉奖项 {#honors-and-awards}
 
+- 研究生科研奖学金（Graduate Research Fellowship），乔治·华盛顿大学，2027 年春季
 - ICML 2026 金牌审稿人 (Top Reviewers Recognition)，2026
 - 英诺国际交流奖学金，武汉大学，2024
 - 英诺卓越奖学金（Top 3%），武汉大学，2023，2024

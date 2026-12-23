@@ -46,6 +46,7 @@ The peer review system is under immense pressure, and I feel a little uneasy abo
 
 ## Honors and Awards {#honors-and-awards}
 
+- Graduate Research Fellowship, George Washington University, Spring 2027
 - ICML 2026 Gold Reviewer (Top Reviewers Recognition), 2026
 - Innova International Exchange Scholarship, Wuhan University, 2024
 - Innova Excellence Scholarship (Top 3%), Wuhan University, 2023, 2024
